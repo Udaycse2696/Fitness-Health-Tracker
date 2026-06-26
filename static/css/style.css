@@ -1,0 +1,206 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+
+background:#f4f7fa;
+
+}
+
+header{
+
+background:#1abc9c;
+
+padding:20px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+color:white;
+
+}
+
+nav a{
+
+text-decoration:none;
+
+color:white;
+
+margin:10px;
+
+font-size:18px;
+
+}
+
+.hero{
+
+height:80vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+}
+
+.hero h2{
+
+font-size:50px;
+
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:22px;
+
+width:60%;
+
+}
+
+.btn{
+
+margin-top:30px;
+
+padding:15px 35px;
+
+background:#1abc9c;
+
+text-decoration:none;
+
+color:white;
+
+border-radius:10px;
+
+font-size:20px;
+
+}
+
+footer{
+
+background:#222;
+
+color:white;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+/*add new code*/
+
+.container{
+    width:420px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+}
+
+.container h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.container input,
+.container select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+.container button{
+    width:100%;
+    padding:12px;
+    background:#1abc9c;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.container button:hover{
+    background:#16a085;
+}
+
+.container p{
+    text-align:center;
+    margin-top:15px;
+}
+
+/*add dasboard*/
+
+
+.dashboard{
+
+width:80%;
+
+margin:40px auto;
+
+}
+
+.card{
+
+background:white;
+
+padding:20px;
+
+border-radius:10px;
+
+box-shadow:0 0 10px rgba(0,0,0,.2);
+
+margin-top:20px;
+
+margin-bottom:30px;
+
+}
+
+.card p{
+
+font-size:18px;
+
+margin:10px 0;
+
+}
+
+.dashboard ul{
+
+background:white;
+
+padding:20px;
+
+border-radius:10px;
+
+box-shadow:0 0 10px rgba(0,0,0,.2);
+
+list-style:none;
+
+}
+
+.dashboard li{
+
+padding:12px;
+
+font-size:18px;
+
+border-bottom:1px solid #ddd;
+
+}

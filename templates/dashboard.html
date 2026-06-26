@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Fitness & Health Tracker</h1>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/nutrition">Nutrition</a>
+        <a href="/bmi">BMI</a>
+    </nav>
+</header>
+
+<div class="dashboard">
+
+    <h2>Welcome {{ user[1] }} 👋</h2>
+
+    <div class="card">
+
+        <p><strong>Age:</strong> {{ user[2] }}</p>
+
+        <p><strong>Gender:</strong> {{ user[3] }}</p>
+
+        <p><strong>Email:</strong> {{ user[4] }}</p>
+
+        <p><strong>Height:</strong> {{ user[6] }} cm</p>
+
+        <p><strong>Weight:</strong> {{ user[7] }} kg</p>
+
+        <p><strong>Goal:</strong> {{ user[8] }}</p>
+
+    </div>
+
+    <h3>Today's Goals</h3>
+
+    <ul>
+        <li>💧 Drink 3 Litres of Water</li>
+        <li>🥚 Protein Target: 120 g</li>
+        <li>😴 Sleep: 8 Hours</li>
+        <li>🏃 Exercise: 45 Minutes</li>
+    </ul>
+
+</div>
+
+</body>
+</html>
